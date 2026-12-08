@@ -34,7 +34,7 @@ int main()
     fprintf(fp, "Mark : %.2f\n", s.mark); 
     fprintf(fp, "Phone : %s\n", c.phone); 
     fclose(fp); 
-    printf("\nStudent details written to file successfully.\n"); 
+    printf("\nStudent details written to file successfully.\n");
     fp = fopen("student.txt", "r"); 
     if (fp == NULL) 
     { 
